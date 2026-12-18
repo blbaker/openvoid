@@ -139,8 +139,8 @@ Not supported yet:
 
 Void's runtime reads its bindings (`env.DB`, `env.KV`, `env.STORAGE` and plain variables) from
 an `AsyncLocalStorage` it keeps on `globalThis` under a registered symbol. OpenVoid's server
-runs every request inside that same storage with its own bindings, so Void's unmodified runtime
-code finds them. The plugin does three more things at build time:
+runs every request through Void's own `withRuntimeEnv()` with its own bindings, so Void's
+unmodified runtime code finds them. The plugin does three more things at build time:
 
 - resolves `void/kv`, `void/storage`, `void/env` to Void's real runtime modules
 - generates `void/db` for the chosen dialect (drizzle over a D1-compatible SQLite binding, or

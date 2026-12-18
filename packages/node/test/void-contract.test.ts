@@ -41,4 +41,20 @@ describe('Void runtime contract', () => {
       await closeEnv(env);
     }
   });
+
+  it('void/_env sees the request scope that runWithEnv opens', async () => {
+    const voidEnv = await load<{ getRuntimeRequestResource<T>(key: object, initialize: () => T): T }>('void/_env');
+    const key = {};
+    const resource = () => voidEnv.getRuntimeRequestResource(key, () => ({}));
+
+    // Negative control: Void refuses request-scoped resources outside a request.
+    assert.throws(resource, /outside a runtime handler/);
+
+    const first = runWithEnv({}, () => {
+      const created = resource();
+      assert.equal(resource(), created);
+      return created;
+    });
+    assert.notEqual(runWithEnv({}, resource), first);
+  });
 });

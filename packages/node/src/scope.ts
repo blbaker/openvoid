@@ -1,25 +1,17 @@
 // The seam between OpenVoid and Void's runtime.
 //
-// Void resolves bindings (env.DB, env.KV, ...) from an AsyncLocalStorage that it keeps on
-// globalThis under Symbol.for('void.envContext.v1'), plus a per-request resource scope under
-// Symbol.for('void.runtimeRequestScope.v1'). Using the same registered symbols means every copy of
-// Void's runtime (the bundled one, the dev server's module runner) sees the env we set here.
-// test/void-contract.test.ts fails if a Void release renames either symbol.
-import { AsyncLocalStorage } from 'node:async_hooks';
+// Void resolves bindings (env.DB, env.KV, ...) and request-scoped resources from AsyncLocalStorage
+// stores that it keeps on globalThis, so every copy of Void's runtime (the bundled one, the dev
+// server's module runner) sees the same request. Void's own withRuntimeEnv() opens both stores for
+// a request. Calling it, rather than writing the stores under their registered symbols, keeps the
+// seam intact when Void changes a store's key or shape: Void 1.18 moved the request scope from
+// Symbol.for('void.runtimeRequestScope.v1') to a v3 scope that also tracks background work.
+// test/void-contract.test.ts fails if a Void release changes this seam.
+import { withRuntimeEnv } from 'void/_env';
 
-const ENV_CONTEXT = Symbol.for('void.envContext.v1');
-const REQUEST_SCOPE = Symbol.for('void.runtimeRequestScope.v1');
-
-type Store = { [ENV_CONTEXT]?: AsyncLocalStorage<object>; [REQUEST_SCOPE]?: AsyncLocalStorage<{ resources: Map<object, unknown> }> };
-const shared = globalThis as Store;
-shared[ENV_CONTEXT] ??= new AsyncLocalStorage();
-shared[REQUEST_SCOPE] ??= new AsyncLocalStorage();
-const envContext = shared[ENV_CONTEXT];
-const requestScope = shared[REQUEST_SCOPE];
-
-/** Run fn with `env` as Void's runtime env, inside a fresh request scope. */
+/** Run fn with `env` as Void's runtime env, inside a Void request scope. */
 export function runWithEnv<T>(env: object, fn: () => T): T {
-  return envContext.run(env, () => requestScope.run({ resources: new Map() }, fn));
+  return withRuntimeEnv(env, fn);
 }
 
 /**
