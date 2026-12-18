@@ -154,7 +154,7 @@ Void release changes the env seam OpenVoid relies on.
 
 ## Development
 
-Requires Node.js 24.21 or newer (Void's minimum), pnpm, and Docker for the service-backed
+Requires Node.js 24.22 or newer (Void's minimum), pnpm, and Docker for the service-backed
 tests.
 
 ```sh
