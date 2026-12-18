@@ -7,6 +7,12 @@ allowBuilds:
   better-sqlite3: false
 minimumReleaseAgeExclude:
   - kysely@0.29.7
+  - '@void/deploy-cloudflare@1.18.1'
+  - '@void/deploy-core@1.18.1'
+  - '@void/edge@1.18.1'
+  - '@void/isr@1.18.1'
+  - '@void/platform@1.18.1'
+  - void@1.18.1
 # @openfga/sdk 0.9.7 (latest) pins axios 1.19.0, which has 12 advisories (7 high) fixed in 1.20.0.
 # Drop this once the SDK depends on a fixed axios itself.
 overrides:

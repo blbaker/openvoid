@@ -145,7 +145,10 @@ export function openvoid(options: OpenVoidOptions = {}): Plugin {
       layout = await readProjectLayout(resolve(userConfig.root ?? process.cwd()), options);
       const { schema } = layout.paths;
       return {
-        ssr: { noExternal: ['@blbaker/openvoid'] },
+        // Void's routing runtime imports `hono` by name, which Vite leaves external, so a deployed
+        // dist/ssr would load whatever hono the host installs. Bundling it keeps @hono/node-server
+        // the only runtime package and the hono version the one Void built with.
+        ssr: { noExternal: ['@blbaker/openvoid', 'hono'] },
         resolve: { alias: schema ? [{ find: /^@schema$/, replacement: schema }] : [] },
       };
     },
