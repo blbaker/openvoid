@@ -10,11 +10,11 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.5",
-    "hono": "^4.13.13"
+    "hono": "^4.13.26"
   },
   "devDependencies": {
     "@blbaker/openvoid": "workspace:*",
     "vite": "^8.0.0",
-    "void": "1.18.1"
+    "void": "1.19.0"
   }
 }
