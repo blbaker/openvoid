@@ -15,6 +15,6 @@
   "devDependencies": {
     "@blbaker/openvoid": "workspace:*",
     "vite": "^8.0.0",
-    "void": "1.19.1"
+    "void": "1.20.0"
   }
 }

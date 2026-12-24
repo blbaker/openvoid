@@ -27,8 +27,8 @@ importers:
         specifier: ^8.0.0
         version: 8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       void:
-        specifier: 1.19.1
-        version: 1.19.1(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.7)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7)
+        specifier: 1.20.0
+        version: 1.20.0(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.7)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7)
 
   examples/notes-pg:
     dependencies:
@@ -46,8 +46,8 @@ importers:
         specifier: ^8.0.0
         version: 8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       void:
-        specifier: 1.19.1
-        version: 1.19.1(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.7)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7)
+        specifier: 1.20.0
+        version: 1.20.0(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.7)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7)
 
   packages/node:
     dependencies:
@@ -95,8 +95,8 @@ importers:
         specifier: ^8.0.0
         version: 8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       void:
-        specifier: 1.19.1
-        version: 1.19.1(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.6)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7)
+        specifier: 1.20.0
+        version: 1.20.0(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.6)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7)
 
 packages:
 
@@ -1395,20 +1395,20 @@ packages:
   '@types/ws@8.5.10':
     resolution: {integrity: sha512-vmQSUcfalpIq0R9q7uTo2lXs6eGIpt9wtnLdMv9LVpIjCA/+ufZRozlVoVelIYixx1ugCBKDhn89vnsEGOCx9A==}
 
-  '@void/deploy-cloudflare@1.19.1':
-    resolution: {integrity: sha512-Kb8hHxEOxVEed5Slhvi+ADfqXiDdlyGavxrp1bnJFR2bI4a/an7oQdM0yBcz67zxmHFkHVpeC9yorSNI9WucaQ==}
+  '@void/deploy-cloudflare@1.20.0':
+    resolution: {integrity: sha512-AGAGS2ZWICvsCDC45CGcZmCC9e7Tx6CUaRJ8cZv+vnYyGcMVIXoqWbC0gjTlkVjAGyzO17pS3+Ezo4U7B4Rt8A==}
 
-  '@void/deploy-core@1.19.1':
-    resolution: {integrity: sha512-FFvPzh9leXciB9aIeLC/58FMbB4668XVGdzHumzYM0tvuqpm0J6aUHVmL6CE52oOl91qZx7sP7ZQOhHwJVxecA==}
+  '@void/deploy-core@1.20.0':
+    resolution: {integrity: sha512-SUeDQ5J09UmV5V8rSdL2t9cTp7d0p5qmN9I/7YQw9/O143fILMJQFaGbpJfH4MnmUaUf4stsrqW+IXwyYnCnKQ==}
 
-  '@void/edge@1.19.1':
-    resolution: {integrity: sha512-chz3cYMeUwbasgeznDSl2bGLmY6C3pakfzw9tu66vav9muqGWuOaXoxsD60zhyW17LWXA5pfc89wjmU6ng2G4A==}
+  '@void/edge@1.20.0':
+    resolution: {integrity: sha512-7niNQPVBt1LdJl63yky7/m46Sa+5N5WztS1881pU7EC4QYoaOsU1KXvQDl3tEqgBkJfWDhI4dHHIb2Jr3j38Mw==}
 
-  '@void/isr@1.19.1':
-    resolution: {integrity: sha512-kJvQxfDSyKCL8vAnC8EY+ULT3A5qyB3dehfQWYXZXi3qe/gaoPfKcxq4fru/g/+2p6qJjKpRKCZ8MJthIVX9WQ==}
+  '@void/isr@1.20.0':
+    resolution: {integrity: sha512-J47glNCk+CWo7Rb1Oa+krJn9Sr7rRv7OW9xhe982VbWUGXwLTN5FdDjxYDvOa5jMoybhQfpv4MQeoXtVbyfv6Q==}
 
-  '@void/platform@1.19.1':
-    resolution: {integrity: sha512-b0T3nI1ZNDUfG+Snrfex+U1z2l5crOg3gpREEUZ8r3gEAOoW5kBFicboh+L7zyQEPDXQp/zK7sPkhtZmg6+hhA==}
+  '@void/platform@1.20.0':
+    resolution: {integrity: sha512-rSs7xhsLnp7E82S+1S/BTm2P+mRKogDaSNe95lb5oZWW/gmmEsHR8sIQpJCex98IBocaVwMAsTXMV6+yYEk0cQ==}
 
   agent-base@6.0.2:
     resolution: {integrity: sha512-RZNwNclF7+MS/8bDg70amg32dyeZGZxiDuQmZxKLAlQjr3jGyLx+4Kkk58UO7D2QdgFIQCovuSuZESne6RG6XQ==}
@@ -2363,8 +2363,8 @@ packages:
       yaml:
         optional: true
 
-  void@1.19.1:
-    resolution: {integrity: sha512-m4XK/xMJmAymZtAg56zKNXYTtG0pxIOTfU4Aj3/8CZBM1YtUGisXSZazE9wp28uRnyz1GSWYggwOo5SiH7cBeg==}
+  void@1.20.0:
+    resolution: {integrity: sha512-m13XYaBT8B3UcjVoHMq2XARb3HGKWxj/dunj0AwmKktroLmY87ah30XU55lbJZxaC/oiJa9Ic44LsbYTj1PWzQ==}
     engines: {node: ^24.22.0 || >=26.12.0}
     hasBin: true
     peerDependencies:
@@ -3419,25 +3419,25 @@ snapshots:
     dependencies:
       '@types/node': 24.19.2
 
-  '@void/deploy-cloudflare@1.19.1':
+  '@void/deploy-cloudflare@1.20.0':
     dependencies:
-      '@void/deploy-core': 1.19.1
+      '@void/deploy-core': 1.20.0
       jsonc-parser: 3.3.1
 
-  '@void/deploy-core@1.19.1': {}
+  '@void/deploy-core@1.20.0': {}
 
-  '@void/edge@1.19.1':
+  '@void/edge@1.20.0':
     dependencies:
-      '@void/deploy-core': 1.19.1
+      '@void/deploy-core': 1.20.0
 
-  '@void/isr@1.19.1':
+  '@void/isr@1.20.0':
     dependencies:
       '@cloudflare/workers-types': 5.20261217.1
-      '@void/edge': 1.19.1
+      '@void/edge': 1.20.0
 
-  '@void/platform@1.19.1':
+  '@void/platform@1.20.0':
     dependencies:
-      '@void/deploy-core': 1.19.1
+      '@void/deploy-core': 1.20.0
       pathslash: 0.1.0
 
   agent-base@6.0.2:
@@ -4274,7 +4274,7 @@ snapshots:
       tsx: 4.23.15
       yaml: 2.9.1
 
-  void@1.19.1(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.6)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7):
+  void@1.20.0(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.6)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7):
     dependencies:
       '@cloudflare/build-output-utils': 1.0.5
       '@cloudflare/config': 1.3.1
@@ -4288,11 +4288,11 @@ snapshots:
       '@hono/bun': 1.0.2(hono@4.13.27)
       '@hono/deno': 1.0.5(hono@4.13.27)
       '@napi-rs/keyring': 2.1.3
-      '@void/deploy-cloudflare': 1.19.1
-      '@void/deploy-core': 1.19.1
-      '@void/edge': 1.19.1
-      '@void/isr': 1.19.1
-      '@void/platform': 1.19.1
+      '@void/deploy-cloudflare': 1.20.0
+      '@void/deploy-core': 1.20.0
+      '@void/edge': 1.20.0
+      '@void/isr': 1.20.0
+      '@void/platform': 1.20.0
       better-auth: 1.7.31(@opentelemetry/api@1.9.1)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@opentelemetry/api@1.9.1)(@types/pg@8.23.1)(better-sqlite3@13.2.0)(kysely@0.29.6)(mysql2@3.27.0(@types/node@24.19.2))(pg@8.23.1))(mysql2@3.27.0(@types/node@24.19.2))(pg@8.23.1)
       better-sqlite3: 13.2.0
       blake3-jit: 1.1.1
@@ -4373,7 +4373,7 @@ snapshots:
       - vue
       - workerd
 
-  void@1.19.1(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.7)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7):
+  void@1.20.0(@opentelemetry/api@1.9.1)(@types/node@24.19.2)(@types/pg@8.23.1)(arktype@2.2.8)(hono@4.13.27)(kysely@0.29.7)(valibot@1.5.0(typescript@5.9.3))(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)(zod@4.6.7):
     dependencies:
       '@cloudflare/build-output-utils': 1.0.5
       '@cloudflare/config': 1.3.1
@@ -4387,11 +4387,11 @@ snapshots:
       '@hono/bun': 1.0.2(hono@4.13.27)
       '@hono/deno': 1.0.5(hono@4.13.27)
       '@napi-rs/keyring': 2.1.3
-      '@void/deploy-cloudflare': 1.19.1
-      '@void/deploy-core': 1.19.1
-      '@void/edge': 1.19.1
-      '@void/isr': 1.19.1
-      '@void/platform': 1.19.1
+      '@void/deploy-cloudflare': 1.20.0
+      '@void/deploy-core': 1.20.0
+      '@void/edge': 1.20.0
+      '@void/isr': 1.20.0
+      '@void/platform': 1.20.0
       better-auth: 1.7.31(@opentelemetry/api@1.9.1)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@opentelemetry/api@1.9.1)(@types/pg@8.23.1)(better-sqlite3@13.2.0)(kysely@0.29.7)(mysql2@3.27.0(@types/node@24.19.2))(pg@8.23.1))(mysql2@3.27.0(@types/node@24.19.2))(pg@8.23.1)
       better-sqlite3: 13.2.0
       blake3-jit: 1.1.1
