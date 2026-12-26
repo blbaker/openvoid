@@ -15,12 +15,12 @@ minimumReleaseAgeExclude:
   - '@cloudflare/workers-auth@0.20.4'
   - '@cloudflare/workers-utils@0.67.1'
   - miniflare@5.20261217.0
-  - '@void/deploy-cloudflare@1.20.1'
-  - '@void/deploy-core@1.20.1'
-  - '@void/edge@1.20.1'
-  - '@void/isr@1.20.1'
-  - '@void/platform@1.20.1'
-  - void@1.20.1
+  - '@void/deploy-cloudflare@1.21.1'
+  - '@void/deploy-core@1.21.1'
+  - '@void/edge@1.21.1'
+  - '@void/isr@1.21.1'
+  - '@void/platform@1.21.1'
+  - void@1.21.1
 # @openfga/sdk 0.9.7 (latest) pins axios 1.19.0, which has 12 advisories (7 high) fixed in 1.20.0.
 # Drop this once the SDK depends on a fixed axios itself.
 overrides:
