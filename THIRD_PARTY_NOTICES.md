@@ -5,8 +5,7 @@ Void's runtime modules from it.
 
 `packages/node/src/codegen.ts` generates a `void/db` module whose structure follows the module
 Void generates for the same purpose, including the list of drizzle helpers it re-exports.
-`packages/node/src/scope.ts` uses the registered symbol names Void's runtime keeps its
-`AsyncLocalStorage` under. Both come from Void:
+That structure comes from Void:
 
     Void - https://github.com/voidzero-dev/void
     MIT License

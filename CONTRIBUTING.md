@@ -4,7 +4,7 @@ Thanks for helping. Issues and pull requests are welcome, especially new recipes
 
 ## Setup
 
-You need Node.js 24.21 or newer, pnpm (the version in `package.json`), and Docker.
+You need Node.js 24.22 or newer, pnpm (the version in `package.json`), and Docker.
 
 ```sh
 pnpm install
